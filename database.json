@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse Gamer Logitech G203 LIGHTSYNC RGB Preto",
+      "marca": "Logitech",
+      "price": 119.99,
+      "promotion": 99.99,
+      "estoque": 99,
+      "descricao": "Mouse gamer com sensor até 8000 DPI e iluminação RGB.",
+      "image": "https://images8.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1755628312_gg.jpg",
+      "link": "https://www.kabum.com.br/produto/112948"
+    },
+    {
+      "id": 2,
+      "name": "Mouse Gamer Logitech G203 LIGHTSYNC RGB Branco",
+      "marca": "Logitech",
+      "price": 122.31,
+      "promotion": 99.99,
+      "estoque": 29,
+      "descricao": "Mouse gamer com iluminação RGB personalizável e conexão USB.",
+      "image": "https://images7.kabum.com.br/produtos/fotos/112947/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-branco-910-005794_1755628134_gg.jpg",
+      "link": "https://www.kabum.com.br/produto/112947"
+    },
+    {
+      "id": 3,
+      "name": "Mouse Gamer Logitech G203 LIGHTSYNC RGB Azul",
+      "marca": "Logitech",
+      "price": 119.99,
+      "promotion": 99.99,
+      "estoque": 5,
+      "descricao": "Mouse gamer com 6 botões programáveis e até 8000 DPI.",
+      "image": "https://images5.kabum.com.br/produtos/fotos/120485/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-azul-910-005795_1755628455_gg.jpg",
+      "link": "https://www.kabum.com.br/produto/120485"
+    },
+    {
+      "id": 4,
+      "name": "Mouse Gamer Logitech G203 RGB",
+      "marca": "Logitech",
+      "price": 145.0,
+      "promotion": 99.99,
+      "estoque": 20,
+      "descricao": "Mouse com sensor preciso e iluminação RGB LIGHTSYNC.",
+      "image": "https://images1.kabum.com.br/produtos/fotos/sync_mirakl/166771/xlarge/Mouse-Logitech-Gamer-G203-Lightsync-RGB-Com-Fio-USB-8000-DPI_1770400418.jpg",
+      "link": "https://www.kabum.com.br/produto/166771"
+    },
+    {
+      "id": 5,
+      "name": "Placa de Vídeo MSI RTX 4060 Gaming X 8GB",
+      "marca": "MSI",
+      "price": 2199.9,
+
+      "estoque": 0,
+      "descricao": "Placa de vídeo RTX 4060 com DLSS e Ray Tracing.",
+      "image": "https://images5.kabum.com.br/produtos/fotos/472155/placa-de-video-rtx-4060-gaming-x-msi-nvidia-geforce-8gb-gddr6-dlss-ray-tracing_1687981496_gg.jpg",
+      "link": "https://www.kabum.com.br/produto/472155"
+    }
+  ]
+}
